@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Web test</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        [class="second"] > h6 ~ a{
+            color:rgb(0, 123, 0);
+        }
+        
+    </style>
 </head>
 <body>
     <!--주석 처리-->
@@ -18,7 +25,7 @@
         <h6>This is heading 6</h6>
         <p>내 웹페이지</p>
         <blockquote cite = "https://www.naver.com/">
-            <p>네이버 인용</p>
+            <p style="font-size: 24px;">네이버 인용</p>
         </blockquote>     
         <a href = "https://www.hanyang.ac.kr/" target="_blank" title="title">hanyang</a>
     </div> 
@@ -47,20 +54,23 @@
             <tr>
                 <th>이름</th>
                 <th>age</th>
-                <th>school</th>
+                <th title = "학교">school</th>
             </tr>
             <tr>
                 <td>su</td>
                 <td>123</td>
-                <td>hanyang</td>
+                <td><span title = "한양">hanyang</span></td>
             </tr>
         </table>
     </div>
-    <div>
+    <div class = "5th">
         <audio controls>
             <source src = "audio_sample.mp3" type="audio/mp3">
             지원하지 않는 웹브라우저입니다.
         </audio>
+    </div>
+    <div class = "par">
+        <div class = "child"></div>
     </div>
 </body>
 </html>
