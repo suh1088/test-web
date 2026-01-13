@@ -1,14 +1,25 @@
+.first{
+    height: 500px; /* sticky가 움직일 수 있는 충분한 '길'을 만들어줍니다 */
+    background-color: #f0f0f0;
+    position: relative;
+}
+
+
 h1{
     margin :10px 10px;
     border: 10px dotted rgb(0, 0, 255);
     padding: 10px 10px;
-    width: 180px;
+    width: 1000px;
     background-color: aquamarine;
+    position : sticky;
+    top:5px;
     color : rgb(255, 0, 0);
+    font-family: "Big Shoulders Stencil";
 }
 
 h3{
-
+    font-family: d2coding "times new roman", serif;
+    font-size: 30px;
 }
 
 body{
@@ -17,9 +28,19 @@ body{
 
 .par{
     width: 320px;
-    height: 240px;
+    height: 500px;
     border: 1px solid black;
     overflow: scroll;
+}
+
+.par h2{
+    padding: 10px 10px;
+    color: rgb(0, 0, 0);
+    position: sticky;
+    top: 0;
+    background-color: red;
+    float: left;
+    font-family: "Noto Sans Korean";
 }
 
 .child{
@@ -32,4 +53,19 @@ body{
 
 p{
     margin:10px 20px;
+}
+
+.first img{
+    transition: transform 0.5s ease-in-out;
+}
+
+.first img:hover{
+    transform: rotate(30deg);
+}
+
+.lorem {
+    font-family: 'Times New Roman', Times, serif;
+
+    h2 { font-size: 50px; }
+    p  { font-size: 20px; }
 }
