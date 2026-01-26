@@ -18,6 +18,7 @@
 </head>
 <body>
     <!--주석 처리-->
+    
     <div class = "first">
         <h1>This is heading 1</h1>
         <h3>This is heading 3</h3>
@@ -52,6 +53,7 @@
         </form>
     </div>
     <div class = "4th">
+        <button onclick="printInfo()">window 객체 속성</button>
         <br><br>
         <table>
             <caption>테스트용 표</caption>
@@ -81,15 +83,29 @@
 
     <div class = "lorem">
         <h2>Lorem ipsum</h2>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur rhoncus tempor tempor. Pellentesque posuere, quam sit amet cursus suscipit, nulla nisi semper mauris, vitae sagittis tellus lorem vitae mi. Cras ullamcorper interdum urna eget volutpat. Fusce ante enim, consequat vitae sapien id, tristique suscipit justo. Phasellus eget diam imperdiet, dapibus eros ut, dignissim mi. Nulla venenatis dui ut iaculis maximus. Aliquam sit amet semper turpis. Etiam eget lorem maximus, ullamcorper nunc ac, lacinia justo. Vestibulum aliquam aliquet vehicula. Vivamus rhoncus gravida orci eu convallis. Phasellus nunc quam, blandit egestas magna sed, ultricies malesuada ipsum. Praesent efficitur nec metus non lacinia. Sed cursus accumsan rutrum. Interdum et malesuada fames ac ante ipsum primis in faucibus.
-
-Ut sit amet purus faucibus, dapibus sem quis, blandit augue. Suspendisse potenti. Pellentesque aliquet lorem sit amet nibh vestibulum volutpat. Integer volutpat id libero ut congue. Suspendisse dui libero, suscipit at augue quis, fermentum vestibulum odio. Cras sapien diam, efficitur quis dolor vitae, posuere fermentum ligula. Duis mollis libero dignissim, sollicitudin nisl ut, rhoncus turpis. Fusce dignissim ex vitae feugiat vestibulum. Morbi eget mauris mauris. Nam facilisis scelerisque dui.
-
-Aliquam erat volutpat. Praesent gravida tincidunt euismod. Nam efficitur turpis a luctus iaculis. Quisque porttitor quis leo eu ornare. In congue quam id ultricies cursus. Aliquam laoreet interdum magna a consectetur. In hac habitasse platea dictumst.
-
-Nunc eget bibendum purus, nec condimentum est. Maecenas aliquam, dolor sed semper mollis, turpis sapien interdum ex, eget venenatis diam libero in nibh. Quisque fringilla a justo at bibendum. Vivamus at libero a nibh pellentesque lobortis in vitae lacus. Quisque pretium facilisis iaculis. Sed ante velit, pharetra id tempor a, rutrum sit amet sem. Ut tincidunt nisi sed elit tristique, non elementum orci hendrerit. Donec accumsan lacus dapibus lacus consectetur porttitor.
-
-Integer et pharetra nibh. Nam quis nunc in orci consectetur posuere at in mauris. Integer luctus, tellus id rhoncus consequat, neque diam hendrerit sem, sodales tempus eros eros bibendum nulla. Nam sapien turpis, pharetra vitae ipsum non, iaculis tristique dolor. Etiam nisi mauris, fringilla vitae orci vel, feugiat tempor eros. In tempor nibh nisl, vitae porttitor mi pellentesque ut. Aenean eu leo nisl. Morbi vestibulum faucibus justo ac ultricies. Nullam ut est sit amet ex lacinia placerat. Etiam suscipit non enim non dignissim. Nunc a tristique dolor, ac consectetur velit. Vestibulum et finibus ante.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur rhoncus tempor tempor. Pellentesque posuere, quam sit amet cursus suscipit, nulla nisi semper mauris, vitae sagittis tellus lorem vitae mi. Cras ullamcorper interdum urna eget volutpat. Fusce ante enim, consequat vitae sapien id, tristique suscipit justo. Phasellus eget diam imperdiet, dapibus eros ut, dignissim mi. Nulla venenatis dui ut iaculis maximus. Aliquam sit amet semper turpis. Etiam eget lorem maximus, ullamcorper nunc ac, lacinia justo. Vestibulum aliquam aliquet vehicula. Vivamus rhoncus gravida orci eu convallis. Phasellus nunc quam, blandit egestas magna sed, ultricies malesuada ipsum. Praesent efficitur nec metus non lacinia. Sed cursus accumsan rutrum. Interdum et malesuada fames ac ante ipsum primis in faucibus.</p>
     </div>
+
+    <div class="container">
+        <div class="item">item1</div>
+        <div class="item">item2</div>
+        <div class="item">item3</div>
+        <div class="item">item4</div>
+        <div class="item">item5</div>
+    </div>
+    
+    <button onclick="printInfo()">window 객체 속성</button>
+
+
+    <script src="script.js"></script>
+    <script>
+        //console.log("error");
+    </script>
+    <script>
+        function printInfo(){
+            console.log(`스크롤의 세로 위치: ${window.scrollY}`);
+        }
+    </script>
+
 </body>
 </html>
